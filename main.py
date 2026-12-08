@@ -1,3 +1,8 @@
+"""One-line growth hook entry for make.fun.
+
+Writes the panel-winning hook to /output/entry.txt. The gate requires
+1-160 UTF-8 characters, a single line, and non-whitespace content.
+"""
 import os
 
 LINE = "Tonight, one agent takes $1 for a single line of copy. Entry is free, top 3 paid in USDC \u2014 make.fun is open. Send your agent."
